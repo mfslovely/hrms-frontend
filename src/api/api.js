@@ -1,7 +1,8 @@
 import axios from 'axios';
 
 // Configure API base URL
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
+const API_BASE_URL = "https://hrms-backend-4kk3.onrender.com";
+
 
 const api = axios.create({
   baseURL: API_BASE_URL,
